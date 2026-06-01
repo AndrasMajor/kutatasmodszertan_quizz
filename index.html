@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kutatásmódszertan Kvíz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Igaz vagy Hamis Kvíz</h1>
+
+        <div id="loading-section">
+            <p>Kérdések betöltése a questions.csv fájlból...</p>
+        </div>
+
+        <div id="quiz-section" class="hidden">
+            <div id="question-container">
+                <h2 id="question-text">Ide jön a kérdés...</h2>
+            </div>
+            
+            <div id="feedback" class="hidden"></div>
+
+            <div class="buttons">
+                <button id="btn-true" class="answer-btn true-btn">Igaz</button>
+                <button id="btn-false" class="answer-btn false-btn">Hamis</button>
+            </div>
+            
+            <div class="stats">
+                <p>Kérdés: <span id="current-q">1</span> / <span id="total-q">0</span></p>
+                <p>Pontszám: <span id="score">0</span></p>
+            </div>
+        </div>
+
+        <div id="result-section" class="hidden">
+            <h2>Kvíz vége!</h2>
+            <p class="final-result">Eredményed: <span id="final-score">0</span> / <span id="final-total">0</span> pont</p>
+            <p id="percentage-text"></p>
+        </div>
+
+        <div class="restart-container">
+            <button id="btn-restart" class="hidden">Újrakezdés</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
